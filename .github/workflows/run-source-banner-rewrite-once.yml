@@ -41,7 +41,7 @@ jobs:
             exit 0
           fi
           count="$(git diff --cached --name-only | wc -l | tr -d ' ')"
-          echo "Exact source-banner rewrite matched \${count} case page(s)."
+          echo "Exact source-banner rewrite matched ${count} case page(s)."
           git diff --cached --stat
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
@@ -51,7 +51,7 @@ jobs:
             --base main \
             --title "Reword standard case-page source banners" \
             --body "## Summary
-          - Reword only the exact repeated sentence inside case-page \`.fcg-src\` blocks.
+          - Reword only the exact repeated sentence inside case-page .fcg-src blocks.
           - Preserve source links, page content and all page-specific evidence qualifications.
           - The exact-match dry run and validation ran before any file was changed.
 
